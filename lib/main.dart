@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Text(
-                "karen O. Cezar",
+                "karyll Mae Mancia",
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
@@ -34,9 +34,9 @@ class MyApp extends StatelessWidget {
 
               Text("Hobbies:"),
               SizedBox(height: 5),
-              Text("• Reading"),
-              Text("• Playing"),
-              Text("• Watching"),
+              Text("• traveling"),
+              Text("• Gaming"),
+              Text("• Watching videos"),
             ],
           ),
         ),
